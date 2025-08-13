@@ -1,0 +1,2 @@
+import Head from 'next/head';import Header from '../components/Header';import ProductCard from '../components/ProductCard';import { products } from '../lib/products';
+export default function Home(){return(<><Head><title>E-Commerce Store</title><meta name="viewport" content="width=device-width, initial-scale=1"/></Head><Header /><main className="container pb-12"><h1 className="text-2xl font-bold mb-4">Products</h1><div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">{products.map(p=>(<ProductCard key={p.id} {...p}/>))}</div></main></>);}

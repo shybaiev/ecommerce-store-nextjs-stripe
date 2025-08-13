@@ -1,0 +1,4 @@
+import Image from 'next/image';import { useCart } from '../store/cartStore';
+type Props={id:string;name:string;description:string;price:number;image:string;};function formatPrice(c:number){return `$${(c/100).toFixed(2)}`;}
+export default function ProductCard({id,name,description,price,image}:Props){const add=useCart(s=>s.add);
+return(<div className="card"><div className="aspect-[4/3] bg-gray-100 rounded-lg mb-3 relative overflow-hidden"><Image alt={name} src={image} fill sizes="(max-width: 768px) 100vw, 33vw" style={{objectFit:'cover'}}/></div><h3 className="text-lg font-semibold">{name}</h3><p className="text-sm text-gray-600 mb-3">{description}</p><div className="flex items-center justify-between"><span className="font-semibold">{formatPrice(price)}</span><button className="btn" onClick={()=>add({id,name,price})}>Add to cart</button></div></div>);}
