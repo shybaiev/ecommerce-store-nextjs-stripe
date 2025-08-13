@@ -1,0 +1,2 @@
+import Link from 'next/link';import Header from '../components/Header';import Head from 'next/head';
+export default function Success(){return(<><Head><title>Payment Success</title></Head><Header /><main className="container"><div className="card mt-6"><h1 className="text-2xl font-bold mb-2">Thank you!</h1><p>Your payment was successful. (Stripe test mode)</p><Link href="/" className="btn mt-4 inline-block">Continue shopping</Link></div></main></>);}

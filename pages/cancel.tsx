@@ -1,0 +1,2 @@
+import Link from 'next/link';import Header from '../components/Header';import Head from 'next/head';
+export default function Cancel(){return(<><Head><title>Payment Canceled</title></Head><Header /><main className="container"><div className="card mt-6"><h1 className="text-2xl font-bold mb-2">Payment canceled</h1><p>Your payment was canceled.</p><Link href="/cart" className="btn mt-4 inline-block">Back to cart</Link></div></main></>);}
